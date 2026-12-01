@@ -1,0 +1,21 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "user_url_token",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "用户ID",
+      "descriptionEn": "User ID",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "用户ID/User ID",
+        "title": "User Url Token"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
